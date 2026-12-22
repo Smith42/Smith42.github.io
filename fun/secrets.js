@@ -1,7 +1,7 @@
 // Sitewide secrets counter
 window.SecretTracker = (function() {
     const STORAGE_KEY = 'secrets-found';
-    const TOTAL = 6;
+    const TOTAL = 7;
     const found = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
 
     function getCount() {
@@ -66,6 +66,7 @@ window.SecretTracker = (function() {
             crt: { name: 'CRT Mode', trigger: 'Type CRT' },
             breakout: { name: 'Breakout', trigger: 'Type BREAKOUT' },
             flappy: { name: 'Flappy Glider', trigger: 'Type FLAPPY' },
+            night_shift: { name: 'Night Shift', trigger: 'Type POMELO' },
             secrets_await: { name: 'Secrets Await', trigger: 'Click the banner' }
         };
 

@@ -298,10 +298,18 @@ footer {
 
 .footer-gifs {
     width: 100%;
-    overflow: hidden;
     display: flex;
-    gap: 2rem;
+    flex-wrap: wrap;
+    gap: min(2rem, 4vw);
+    align-items: center;
     justify-content: center;
+}
+
+#night-shift {
+    display: flex;
+    min-height: 44px;
+    align-items: center;
+    image-rendering: pixelated;
 }
 
 .footer-gif {

@@ -7,6 +7,7 @@
         crt: "Did you know? The meaning of life is 42. Also, try typing CRT.",
         breakout: "Type BREAKOUT. I'll wait. I'm a paperclip, I've got nothing but time.",
         flappy: "Birds aren't real, but FLAPPY ones are. Try typing it.",
+        night_shift: "The cat on the night shift is called POMELO. Try typing that.",
         secrets_await: "That banner up there is more clickable than it looks."
     };
 
@@ -15,6 +16,7 @@
         konami: "Konami code. You and every other '90s kid.",
         iddqd: "God Mode. Somewhere, John Carmack felt a disturbance.",
         crt: "CRT mode. Your eyeballs must be thrilled.",
+        night_shift: "Pomelo has very strong opinions about flying floppy disks.",
         flappy: "A flappy shoggoth. The eldritch horrors just keep getting more casual."
     };
 
@@ -29,7 +31,7 @@
         "The paperclip maximizer is a thought experiment about an AI that turns everything into paperclips. I'm not saying it worked, but here I am.",
     ];
 
-    // Completionist tips — all 6 secrets found
+    // Completionist tips — all secrets found
     var completionist = [
         "You found everything. I'm genuinely unsure what to say.",
         "All secrets found. I'm unemployed now :( .",
@@ -135,11 +137,11 @@
         var count = Object.keys(found).length;
         var pool = [];
 
-        if (count >= 6) {
+        var secretKeys = Object.keys(hints);
+        if (count >= secretKeys.length) {
             pool = pool.concat(completionist);
             pool = pool.concat(general);
         } else {
-            var secretKeys = Object.keys(hints);
             for (var i = 0; i < secretKeys.length; i++) {
                 if (!found[secretKeys[i]]) {
                     pool.push(hints[secretKeys[i]]);
